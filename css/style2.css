@@ -1,0 +1,94 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* Background */
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    padding:20px;
+}
+
+/* Table Container */
+.table-container{
+    width:90%;
+    max-width:1000px;
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(12px);
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);
+}
+
+/* Heading */
+h1{
+    text-align:center;
+    color:white;
+    margin-bottom:20px;
+    letter-spacing:1px;
+}
+
+/* Table */
+table{
+    width:100%;
+    border-collapse:collapse;
+    overflow:hidden;
+    border-radius:15px;
+    background:white;
+}
+
+/* Header */
+thead tr,
+tr:first-child{
+    background:linear-gradient(90deg,#4facfe,#00f2fe);
+    color:white;
+}
+
+/* Header Cells */
+th{
+    padding:16px;
+    font-size:15px;
+    text-transform:uppercase;
+    letter-spacing:0.5px;
+}
+
+/* Table Data */
+td{
+    padding:14px;
+    text-align:center;
+    border-bottom:1px solid #e0e0e0;
+    color:#333;
+    transition:0.3s;
+}
+
+/* Zebra Rows */
+tbody tr:nth-child(even){
+    background:#f7f9fc;
+}
+
+/* Hover Effect */
+tbody tr:hover{
+    background:#dff6ff;
+    transform:scale(1.01);
+    transition:0.3s ease;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    table{
+        font-size:13px;
+    }
+
+    th,td{
+        padding:10px;
+    }
+}

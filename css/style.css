@@ -1,0 +1,88 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body Styling */
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+}
+
+/* Main Container */
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Card */
+.card{
+    background:#ffffff;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    text-align:center;
+    width:400px;
+}
+
+/* Heading */
+.card h1{
+    color:#1e3c72;
+    margin-bottom:15px;
+    font-size:30px;
+}
+
+/* Paragraph */
+.card p{
+    color:#666;
+    margin-bottom:30px;
+    font-size:15px;
+}
+
+/* Button Group */
+.button-group{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+/* Buttons */
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#1e3c72;
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:all 0.3s ease;
+}
+
+/* Hover Effect */
+button:hover{
+    background:#2a5298;
+    transform:translateY(-3px);
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Responsive */
+@media(max-width:500px){
+    .card{
+        width:90%;
+        padding:30px;
+    }
+
+    .card h1{
+        font-size:24px;
+    }
+}
